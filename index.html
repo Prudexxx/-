@@ -1,0 +1,1634 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+    <!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=105414925', 'ym');
+
+    ym(105414925, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/105414925" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="yandex-verification" content="869ed4bda127e24d" />
+        <title>МедСправки в Москве - Оформление медицинских справок с доставкой</title>
+    <meta name="description" content="Оформление медицинских справок в Москве с доставкой до метро. Справки для бассейна, работы, учебы, спорта. Быстро, официально, недорого.">
+    <meta name="keywords" content="медицинские справки, справка для бассейна, справка для работы, медсправки Москва, оформление справок, справка 086у, справка для учебы">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="МедСправки">
+    
+    <!-- Open Graph метатеги для соцсетей -->
+    <meta property="og:title" content="МедСправки в Москве - Оформление медицинских справок с доставкой">
+    <meta property="og:description" content="Оформление медицинских справок в Москве с доставкой до метро. Справки для бассейна, работы, учебы, спорта.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="http://spravka777.ru">
+    <meta property="og:image" content="http://spravka777.ru/сердце.png">
+    <meta property="og:site_name" content="МедСправки">
+
+    <!-- Другие  теги -->
+    <link rel="icon" href="сердце.png" type="image/png" />
+
+    
+    <!-- Каноническая ссылка -->
+    <link rel="canonical" href="http://spravka777.ru">
+
+    <style>
+
+        /* Анимация появления из центра с увеличением */
+        .logo-animation {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 40px;
+            font-weight: bold;
+            color: red;
+            text-shadow: 
+                0 0 10px rgb(230, 255, 5),
+                0 0 20px rgb(230, 255, 5),
+                0 0 30px rgb(230, 255, 5);
+            opacity: 0;
+            animation: logoAnimation 3s ease-in-out forwards;
+            z-index: 9999;
+        }
+        
+        @keyframes logoAnimation {
+            0% {
+                opacity: 0;
+                transform: translate(-50%, -50%) scale(0.5);
+            }
+            20% {
+                opacity: 1;
+                transform: translate(-50%, -50%) scale(1);
+            }
+            80% {
+                opacity: 1;
+                transform: translate(-50%, -50%) scale(1.2);
+            }
+            100% {
+                opacity: 0;
+                transform: translate(-50%, -50%) scale(1.5);
+            }
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .cert-images {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1.5rem 0;
+            justify-content: center;
+        }
+        
+        .cert-image {
+            flex: 1;
+            min-width: 200px;
+            max-width: 300px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+            cursor: pointer;
+        }
+        
+        .cert-image:hover {
+            transform: translateY(-5px);
+        }
+        
+        .cert-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .cert-image-caption {
+            padding: 0.5rem;
+            background-color: #f5f5f5;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #666;
+        }
+        
+        /* Стили для модального окна */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            animation: fadeIn 0.3s ease;
+        }
+        
+        .modal-content {
+            position: relative;
+            margin: auto;
+            display: block;
+            max-width: 90%;
+            max-height: 90%;
+            top: 50%;
+            transform: translateY(-50%);
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+        }
+        
+        .modal-caption {
+            text-align: center;
+            color: #fff;
+            padding: 1rem;
+            font-size: 1.1rem;
+        }
+        
+        .close {
+            position: absolute;
+            top: 15px;
+            right: 35px;
+            color: #fff;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            z-index: 1001;
+        }
+        
+        .close:hover {
+            color: #bbb;
+        }
+        
+        .modal-nav {
+            position: absolute;
+            top: 50%;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            padding: 0 20px;
+            transform: translateY(-50%);
+        }
+        
+        .nav-btn {
+            background-color: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 24px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background-color 0.3s;
+        }
+        
+        .nav-btn:hover {
+            background-color: rgba(255, 255, 255, 0.4);
+        }
+        
+        @media (max-width: 768px) {
+            .cert-images {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .cert-image {
+                max-width: 100%;
+            }
+            
+            .modal-content {
+                max-width: 95%;
+                max-height: 80%;
+            }
+            
+            .close {
+                top: 10px;
+                right: 20px;
+                font-size: 30px;
+            }
+            
+            .nav-btn {
+                width: 40px;
+                height: 40px;
+                font-size: 18px;
+            }
+        }
+        
+        /* Остальные стили остаются без изменений */
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+            background-color: #f5f7fa;
+            color: #333;
+        }
+        
+        /* Стили для шапки */
+        header {
+            background: linear-gradient(135deg, #1e88e5, #0d47a1);
+            color: white;
+            padding: 1rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            width: 100%;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            white-space: nowrap;
+        }
+        
+        .logo i {
+            margin-right: 10px;
+            font-size: 2rem;
+        }
+        
+        /* Стили для гамбургер-меню */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            width: 30px;
+            height: 21px;
+            position: relative;
+        }
+        
+        .hamburger span {
+            display: block;
+            height: 3px;
+            width: 100%;
+            background-color: white;
+            border-radius: 3px;
+            transition: all 0.3s ease;
+            position: absolute;
+        }
+        
+        .hamburger span:nth-child(1) {
+            top: 0;
+        }
+        
+        .hamburger span:nth-child(2) {
+            top: 9px;
+        }
+        
+        .hamburger span:nth-child(3) {
+            top: 18px;
+        }
+        
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg);
+            top: 9px;
+        }
+        
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg);
+            top: 9px;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            position: relative;
+            white-space: nowrap;
+        }
+        
+        nav ul li a:hover {
+            color: #bbdefb;
+        }
+        
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: #bbdefb;
+            transition: width 0.3s;
+        }
+        
+        nav ul li a:hover::after {
+            width: 100%;
+        }
+        
+        /* Стили для основного контента */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+            width: 100%;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: linear-gradient(rgba(30, 136, 229, 0.9), rgba(13, 71, 161, 0.9));
+            color: white;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            width: 100%;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s ease;
+            word-wrap: break-word;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease 0.2s both;
+            word-wrap: break-word;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: #ff9800;
+            color: white;
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(255, 152, 0, 0.4);
+            animation: fadeInUp 1s ease 0.4s both;
+            white-space: nowrap;
+        }
+        
+        .cta-button:hover {
+            background-color: #f57c00;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 152, 0, 0.6);
+        }
+        
+        /* Стили для кнопок справок */
+        .cert-buttons-container {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+            width: 100%;
+        }
+        
+        .cert-buttons-container h2 {
+            margin-bottom: 1.5rem;
+            color: #1e88e5;
+            text-align: center;
+            word-wrap: break-word;
+        }
+        
+        .cert-buttons {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            width: 100%;
+        }
+        
+        .cert-button {
+            background-color: #e3f2fd;
+            border: none;
+            padding: 1rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 500;
+            color: #1565c0;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 80px;
+        }
+        
+        .cert-button:hover {
+            background-color: #bbdefb;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .cert-button.active {
+            background-color: #1e88e5;
+            color: white;
+        }
+        
+        .cert-button-icon {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        /* Стили для окна справки */
+        .cert-display {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+            width: 100%;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        .cert-display h2 {
+            margin-bottom: 1.5rem;
+            color: #1e88e5;
+            word-wrap: break-word;
+            border-bottom: 2px solid #e3f2fd;
+            padding-bottom: 0.5rem;
+        }
+        
+        .cert-description {
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+            color: #555;
+        }
+        
+        .cert-prices {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .price-option {
+            flex: 1;
+            min-width: 200px;
+            background-color: #f9f9f9;
+            padding: 1rem;
+            border-radius: 8px;
+            border-left: 4px solid #1e88e5;
+            height: 200px; /* фиксированная высота */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }   
+        
+        .price-option h4 {
+            color: #1e88e5;
+            margin-bottom: 0.5rem;
+        }
+        
+        .price-option .price {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: #ff9800;
+            margin-bottom: 0.5rem;
+        }
+        
+        .price-option p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .cert-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .cert-feature {
+            display: flex;
+            align-items: center;
+            background-color: #e8f5e9;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            color: #2e7d32;
+            font-size: 0.9rem;
+        }
+        
+        .cert-feature i {
+            margin-right: 0.5rem;
+        }
+        
+        .order-button {
+            display: block;
+            background-color: #ff9800;
+            color: white;
+            padding: 0.8rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+            margin: 0 auto;
+        }
+        
+        .order-button:hover {
+            background-color: #f57c00;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(255, 152, 0, 0.4);
+        }
+        
+        /* Стили для услуг */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            width: 100%;
+        }
+        
+        .service-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: fadeIn 0.8s ease;
+            width: 100%;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .service-icon {
+            background-color: #e3f2fd;
+            height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+        }
+        
+        .service-card-content {
+            padding: 1.5rem;
+            width: 100%;
+        }
+        
+        .service-card h3 {
+            color: #1e88e5;
+            margin-bottom: 0.5rem;
+            word-wrap: break-word;
+        }
+        
+        .service-card p {
+            color: #666;
+            margin-bottom: 1rem;
+            word-wrap: break-word;
+        }
+        
+        .service-card .price {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: #ff9800;
+            margin-bottom: 1rem;
+        }
+        
+        .service-card .free-delivery {
+            display: inline-block;
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            white-space: nowrap;
+        }
+        
+        /* Стили для отзывов */
+        .reviews {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+            width: 100%;
+        }
+        
+        .reviews h2 {
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #1e88e5;
+            word-wrap: break-word;
+        }
+        
+        .review-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            width: 100%;
+        }
+        
+        .review-card {
+            background-color: #f9f9f9;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid #1e88e5;
+            width: 100%;
+        }
+        
+        .review-card .stars {
+            color: #ff9800;
+            margin-bottom: 0.5rem;
+        }
+        
+        .review-card p {
+            font-style: italic;
+            margin-bottom: 1rem;
+            word-wrap: break-word;
+        }
+        
+        .review-card .author {
+            font-weight: 600;
+            color: #555;
+        }
+        
+        /* Стили для преимуществ */
+        .advantages {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            width: 100%;
+        }
+        
+        .advantage {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+            width: 100%;
+        }
+        
+        .advantage:hover {
+            transform: translateY(-5px);
+        }
+        
+        .advantage-icon {
+            font-size: 3rem;
+            color: #1e88e5;
+            margin-bottom: 1rem;
+        }
+        
+        .advantage h3 {
+            margin-bottom: 0.5rem;
+            color: #333;
+            word-wrap: break-word;
+        }
+        
+        .advantage p {
+            color: #666;
+            word-wrap: break-word;
+        }
+        
+        /* Стили для футера */
+        footer {
+            background-color: #263238;
+            color: white;
+            padding: 3rem 1rem;
+            width: 100%;
+        }
+        
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            width: 100%;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+            word-wrap: break-word;
+        }
+        
+        .footer-section h3::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 2px;
+            background-color: #1e88e5;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section ul li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .footer-section ul li a {
+            color: #b0bec5;
+            text-decoration: none;
+            transition: color 0.3s;
+            word-wrap: break-word;
+        }
+        
+        .footer-section ul li a:hover {
+            color: #1e88e5;
+        }
+        
+        .footer-section p {
+            color: #b0bec5;
+            line-height: 1.6;
+            word-wrap: break-word;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            margin-top: 2rem;
+            border-top: 1px solid #37474f;
+            color: #b0bec5;
+            width: 100%;
+        }
+        
+        /* Анимации */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+        
+        .animated-text {
+            animation: fadeInUp 1s ease;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .hamburger {
+                display: flex;
+            }
+            
+            nav ul {
+                position: fixed;
+                top: 70px;
+                right: -100%;
+                flex-direction: column;
+                background-color: #1e88e5;
+                width: 100%;
+                text-align: center;
+                transition: right 0.3s ease;
+                box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+                z-index: 99;
+                padding: 0;
+            }
+            
+            nav ul.active {
+                right: 0;
+            }
+            
+            nav ul li {
+                margin: 0;
+                padding: 1rem 0;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                width: 100%;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .container {
+                padding: 1rem;
+            }
+            
+            .cert-buttons-container, .cert-display {
+                padding: 1.5rem;
+            }
+            
+            .services, .review-cards, .advantages, .cert-buttons {
+                grid-template-columns: 1fr;
+            }
+            
+            .cert-prices {
+                flex-direction: column;
+            }
+            
+            .price-option {
+                min-width: 100%;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .logo {
+                font-size: 1.4rem;
+            }
+            
+            .hero {
+                padding: 2rem 1rem;
+            }
+            
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+            
+            .cta-button, .order-button {
+                padding: 0.7rem 1.5rem;
+                font-size: 1rem;
+            }
+            
+            .service-card-content, .review-card, .advantage {
+                padding: 1rem;
+            }
+            
+            .footer-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .service-icon, .advantage-icon {
+                height: 150px;
+                font-size: 2.5rem;
+            }
+            
+            .cert-button {
+                min-height: 70px;
+                padding: 0.8rem;
+            }
+        }
+        
+        .cert-display {
+            opacity: 0;
+            transform: translateY(-20px);
+            transition: opacity 0.5s ease, transform 0.5s ease;
+            display: block; /* чтобы он всегда был видим, но невидимым */
+        }
+        
+        .cert-display.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .zakaz {
+            margin-top: 20px;
+    display: flex;
+    justify-content: center; /* по горизонтали по центру */
+    align-items: center;     /* по вертикали по центру, если нужно */
+    gap: 20px;               /* расстояние между иконками */
+  }
+
+  .zakaz a {
+    font-size: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px; /* задаем одинаковую ширину для всех */
+    height: 50px; /* одинаковая высота */
+    text-decoration: none;
+  }
+
+  /* Цвет для иконок */
+  .whatsapp {
+    color: #25D366;
+  }
+
+  .telegram {
+    color: #64adf1;
+  }
+        /* Анимация перемещения из центра в нижний центр */
+
+    </style>
+</head>
+<body>
+       
+    <!-- Шапка сайта -->
+    <header>
+        <div class="header-container">
+             <div class="logo-animation">spravka777.ru</div>
+         
+            <div class="logo">
+                <i>
+                    <svg width="29" height="29" viewBox="0 0 24 24" fill="#ffffff" style="display: inline-block; margin-right: -4px;">
+                        <path d="M12 21.35L10.55 20.03C5.4 15.36 2 12.28 2 8.5C2 5.42 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.09C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.42 22 8.5C22 12.28 18.6 15.36 13.45 20.04L12 21.35Z"/>
+                    </svg>
+                    <svg width="29" height="29" viewBox="0 0 24 24" fill="#ffffff" style="display: inline-block; margin-left: -4px;">
+                        <!-- Более толстый плюс -->
+                        <rect x="10" y="5" width="4" height="14" fill="#ffffff"/>
+                        <rect x="5" y="10" width="14" height="4" fill="#ffffff"/>
+                    </svg>
+                </i> МедСправки
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#advantages">Преимущества</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Модальное окно для просмотра изображений -->
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <div class="modal-nav">
+            <button class="nav-btn prev-btn">&lt;</button>
+            <button class="nav-btn next-btn">&gt;</button>
+        </div>
+        <img class="modal-content" id="modalImage">
+        <div class="modal-caption" id="modalCaption"></div>
+    </div>
+
+    <!-- Основной контент -->
+    <div class="container">
+        <!-- Герой-секция -->
+        <section class="hero">
+            <h2 class="animated-text">Медицинские справки быстрое оформление и доставка по Москве</h2><br>
+            <p class="animated-text">Доставка до любого метро бесплатно. <br>
+            Доставка на адрес от 300р <br>Срочная доставка в течении 2х часов
+        <br>Электронный вариант PDF-моментально </p>
+                  
+            <button class="order-button">
+                <a href="tel:+79011840380" style="color: inherit; text-decoration: none;">89011840380</a>
+            </button>
+            
+  
+
+<div class="zakaz">
+  <!-- WhatsApp -->
+  <a href="https://wa.me/79011840380" target="_blank" class="whatsapp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Telegram -->
+  <a href="https://t.me/MOSspravki" target="_blank" class="telegram">
+    <i class="fab fa-telegram"></i>
+  </a>
+
+  <!-- Max -->
+  <a href="max://79011840380" target="_blank" style="color: #000;">
+    <img src="max.png" alt="Max" style="width: 40px; height: 40px;">
+  </a>
+</div>
+        </section>
+
+        <!-- Кнопки справок -->
+        <section id="certificates" class="cert-buttons-container">
+            <h2>Выберите нужную справку</h2>
+            <div class="cert-buttons">
+                <button class="cert-button active" data-cert="pool">
+                    <div class="cert-button-icon">🏊</div>
+                    Справки для бассейна от 300р
+                </button>
+                <button class="cert-button" data-cert="work">
+                    <div class="cert-button-icon">💼</div>
+                    Справки для госслужащих
+                </button>
+                <button class="cert-button" data-cert="study">
+                    <div class="cert-button-icon">🎓</div>
+                    Справки для студентов и школьников
+                </button>
+                <button class="cert-button" data-cert="driver">
+                    <div class="cert-button-icon">🚗</div>
+                    Справка от врача любой специализации
+                </button>
+                <button class="cert-button" data-cert="sport">
+                    <div class="cert-button-icon">⚽</div>
+                    Справки для спорта
+                </button>
+                <button class="cert-button" data-cert="weapon">
+                    <div class="cert-button-icon">🔫</div>
+                    Санаторно курортные карты и справки для детского лагеря 
+                </button>
+                <button class="cert-button" data-cert="vaccine">
+                    <div class="cert-button-icon">💉</div>
+                    Справка о прохождении вакцинации
+                </button>
+                <button class="cert-button" data-cert="drugoe">
+                    Другое
+                </button>
+            </div>
+        </section>
+
+        <!-- Окно справки -->
+        <section class="cert-display">
+            <h2 id="cert-title">Справка в бассейн</h2>
+            <div class="cert-description" id="cert-description">
+               Действительно в течении 6 месяцев,дети до 10 лет -3 месяца
+            </div>
+            
+            <!-- Добавляем контейнер для изображений справок -->
+            <div class="cert-images" id="cert-images">
+                <div class="cert-image">
+                    <img src="https://via.placeholder.com/300x400/1e88e5/ffffff?text=Справка+в+бассейн+1" alt="Пример справки в бассейн">
+                    <div class="cert-image-caption">Образец справки №1</div>
+                </div>
+                <div class="cert-image">
+                    <img src="https://via.placeholder.com/300x400/2196f3/ffffff?text=Справка+в+бассейн+2" alt="Пример справки в бассейн">
+                    <div class="cert-image-caption">Образец справки №2</div>
+                </div>
+                <div class="cert-image">
+                    <img src="https://via.placeholder.com/300x400/64b5f6/ffffff?text=Справка+в+бассейн+3" alt="Пример справки в бассейн">
+                    <div class="cert-image-caption">Образец справки №3</div>
+                </div>
+            </div>
+            
+            <div class="cert-prices">
+                <div class="price-option">
+                    <h4>Стандартная справка</h4>
+                    <div class="price">300 руб.</div>
+                    <p>Оформление в течение 2 часов</p>
+                </div>
+                <div class="price-option">
+                    <h4>Справка с анализами</h4>
+                    <div class="price">400 руб.</div>
+                    <p>Включает результаты анализов</p>
+                </div>
+            </div>
+            
+            <div class="cert-features">
+                <div class="cert-feature">
+                    <i>✅</i> Официальный документ
+                </div>
+                <div class="cert-feature">
+                    <i>✅</i> Действительна 6 месяцев
+                </div>
+                <div class="cert-feature">
+                    <i>✅</i> Бесплатная доставка до метро
+                </div>
+                <div class="cert-feature">
+                    <i>✅</i> Оформление за 1 день
+                </div>
+            </div>
+            
+            <button class="order-button">
+                <a href="tel:+79011840380" style="color: inherit; text-decoration: none;">Обсудить справку по телефону</a>
+            </button><br><br>
+        <p style="text-align: center;">Для заполнения справки необходимо предоставить данные. Также можно приобрести чистый бланк и заполнить самостоятельно по образцу. <br>
+            Если вам не требуется бумажный оригинал справки -можно сделать скан (электронный вариант).<br>
+            Скан в течение 10 минут, скидка 20 процентов от стоимости справки.
+        </p>
+            
+   
+        </section>
+
+        <!-- Преимущества -->
+        <section id="advantages" class="advantages">
+            <div class="advantage">
+    <div class="advantage-icon">🎁</div>
+    <h3>Для постоянных клиентов</h3>
+    <p>Ежеквартальные приятные акции и сюрпризы 
+</p>
+</div>
+            <div class="advantage">
+                <div class="advantage-icon">🚚</div>
+                <h3>Бесплатная доставка </h3>
+                <p>Доставка до любой станции метро бесплатно в течение 24 часов. Срочная доставка в течение 2 часов. </p>
+            </div>
+            
+            <div class="advantage">
+                <div class="advantage-icon">⏱️</div>
+                <h3>Быстрое оформление</h3>
+                <p>Оформляем справки в день обращения без лишних ожиданий </p>
+            </div>
+            
+            <div class="advantage">
+                <div class="advantage-icon">📋</div>
+                <h3>Все виды справок</h3>
+                <p>Широкий выбор медицинских документов для любых целей</p>
+            </div>
+            
+            <div class="advantage">
+                <div class="advantage-icon">🔒</div>
+                <h3>Конфиденциальность</h3>
+                <p>Гарантируем полную конфиденциальность ваших данных</p>
+            </div>
+            <div class="advantage">
+                <div class="advantage-icon"> ⚖️%</div>
+                <h3>Гибкая система скидок</h3>
+                <p>Скидка, которая растет для вас</p>
+            </div>
+        </section>
+
+        <!-- Отзывы -->
+        <section id="reviews" class="reviews">
+            <h2>Отзывы наших клиентов</h2>
+            <div class="review-cards">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>Заказывала справку в бассейн. Оформили очень быстро, доставили прямо до дома. Очень удобно, рекомендую!</p>
+                    <div class="author">- Анна К.</div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>Нужна была срочно справка для работы. Обратился утром, к вечеру уже был с документом. Отличный сервис!</p>
+                    <div class="author">- Дмитрий С.</div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="stars">★★★★☆</div>
+                    <p>Все понравилось, быстро и качественно. Единственное - немного задержали доставку, но в целом все хорошо.</p>
+                    <div class="author">- Мария Л.</div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Футер -->
+    <footer id="contacts">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>О нас</h3>
+                <p>Мы предоставляем услуги по оформлению медицинских справок быстро, качественно и с бесплатной доставкой.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Контакты</h3>
+                <ul>
+                   <li>📞 <a href="tel:89011840380">89011840380</a></li>
+                    <li>✉️ meripoppins1077@yandex.ru</li>
+                    <li>📍 г. Москва, ул. Борисовский проезд , д. 19</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Часы работы</h3>
+                <ul>
+                    <li>Ежедневно: 8:00 - 23:00</li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Быстрые ссылки</h3>
+                <ul>
+                    <li><a href="#certificates">Справки</a></li>
+                    <li><a href="#reviews">Отзывы</a></li>
+                    <li><a href="#advantages">Преимущества</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="copyright">
+            &copy; 2025 МедСправки.
+        </div>
+    </footer>
+
+    <script>
+        // Данные о справках
+        const certificates = {
+            pool: {
+                title: "Справка в бассейн",
+                description: "Справка в бассейн государственного образца со всеми необходимыми анализами. Действительно в течении 6 месяцев, дети до 10 лет - 3 месяца.",
+                images: [
+                    { src: "Басейн2.PNG", caption: "Справка в бассейн взрослая" },
+                    { src: "Бассейн1.PNG", caption: "Справка в бассейн детская" }
+                ],
+                prices: [
+                    { name: "1 справка", price: "500 руб.", description: "Оформление в течение 2 часов" },
+                    { name: "от двух cправок", price: "400 руб.", description: "Оформление в течение 2 часов" },
+                    { name: "от 10 cправок", price: "300 руб.", description: "Оформление в течение 2 часов" }
+                ],
+                features: ["20% скидка на скан", "Действительна 6 месяцев", "Бесплатная доставка до метро", "Оформление за 1 день"]
+            },
+            work: {
+                title: "Справка для работы",
+                description: "Медицинские справки для госслужащих об отсутствии противопоказаний для профессиональной деятельности.",
+                images: [
+                    { src: "Гос1.PNG", caption: " Справка 989Н(гостайна), копия лицензии прилагается " },
+                    { src: "Гос2.PNG", caption: " Справка 001-ГСу, копия лицензии прилагается" },
+                    { src: "Гос3.PNG", caption: " Справка 29Н(профпатог)" },
+                    { src: "Гос4.PNG", caption: "Свидетельство о состоянии здоровья  " },
+                     { src: "Гос7.PNG", caption: "Справка 086у для работы/учёбы  " },
+                    { src: "Гос5.PNG", caption: " Справка решение/заключение нарколога для работы" },
+                    { src: "Гос6.PNG", caption: "Справка решение/заключение психиатра для работы  " },
+                ],
+                prices: [
+                    { name: "Справка 989Н(гостайна), копия лицензии прилагается", price: "1200 руб.", description: "" },
+                    { name: "Справка 001-ГСу, копия лицензии прилагается ", price: "1200 руб.", description: "" },
+                    { name: "Справка 29Н(профпатог)", price: "1000 руб.", description: "" },
+                    { name: "Свидетельство о состоянии здоровья ", price: "1000 руб.", description: "" },
+                    { name: "Справка решение/заключение нарколога для работы ", price: "1200 руб.", description: "" },
+                    { name: "Справка решение/заключение психиатра для работы  ", price: "1200 руб.", description: "" },
+                           { name: "Справка 086у для работы/учёбы", price: "1200 руб.", description: "" },  
+                    
+                ],
+                features: ["Официальный документ", "Необходимо при устройстве на работу", "Бесплатная доставка до метро", "Оформление за 1 день"]
+            },
+            study: {
+                title: "Справки для студентов и школьников",
+                description: "Медицинские справки для поступления.Справки для студентов об отсутствии по болезни.Справки для школы и детского сада.Справки для освобождения от физкультуры.Академический отпуск.",
+                images: [
+                    { src: "Школ2.PNG", caption: "Справка 086у для работы/учёбы" },
+                    { src: "Школ1.PNG", caption: "Справка 086у для работы/учёбы" },
+                    { src: "Школ3.PNG", caption: "Справка о временной нетрудоспособности студента 095у. " },
+                    { src: "Школ4.PNG", caption: "Медицинское заключение (группа здоровья)для занятий физкультурой" },
+                    { src: "Школ5.PNG", caption: "Справка КЭК, освобождение от физкультуры/акемический отпуск " },
+                    { src: "Школ6.PNG", caption: "Справка фтизиатр (манту/диаскинтест)" },
+                    { src: "Школ7.PNG", caption: "Справка по болезни в школу/детский сад " },
+                    { src: "Школ8.PNG", caption: "Справка детская об отсутствии контактов/эпидокружение" },
+                    { src: "Школ9.PNG", caption: "Медицинское заключение для несовершеннолетних (группа здоровья)" },
+                    { src: "Школ10.PNG", caption: "Справка для сдачи ГТО детская " },
+                    { src: "Школ11.PNG", caption: "Справка от педиатра " },
+                ],
+                prices: [
+                    { name: "Справка 086у для работы/учёбы", price: "1200 руб.", description: "" },
+                    { name: "Справка о временной нетрудоспособности студента 095у. ", price: "800 руб.", description: "" },
+                    { name: "Медицинское заключение (группа здоровья)для занятий физкультурой ", price: "1000 руб.", description: "" },
+                    { name: "Справка КЭК, освобождение от физкультуры/акемический отпуск", price: "1500 руб.", description: "" },
+                    { name: "Справка фтизиатр (манту/диаскинтест", price: "800 руб.", description: "" },
+                    { name: "Справка фтизиатр (манту/диаскинтест)", price: "800 руб.", description: "" },
+                    { name: "Справка по болезни в школу/детский сад ", price: "800 руб.", description: "" },
+                    { name: "Справка детская об отсутствии контактов/эпидокружение", price: "800 руб.", description: "" },
+                    { name: "Медицинское заключение для несовершеннолетних (группа здоровья)", price: "800 руб.", description: "" },
+                    { name: "Справка для сдачи ГТО детская ", price: "600 руб.", description: "" },
+                    { name: "Справка от педиатра  ", price: "800 руб.", description: "" },
+                ],
+                features: ["Официальный документ", "Принимается в любом учебном заведении", "Бесплатная доставка", "Оформление за 1 день"]
+            },
+            driver: {
+                title: "Врач любой специализации",
+                description: "Справки от врача педиатра , терапевта,стоматолога, гинеколога,хирурга,невролога и ТД.Справки по месту требования (отсутствие по болезни). Флюорография.",
+                images: [
+                    { src: "Любой.PNG", caption: "Справка от педиатра " },
+                    { src: "Любой1.PNG", caption: "Справка от врача в свободной форме " },
+                    { src: "Любой2.PNG", caption: "Флюорография " },
+                    { src: "Любой4.PNG", caption: "Справка психоневрологический диспансер" },
+                    { src: "Любой5.PNG", caption: "Справка фтизиатр (манту/диаскинтест" },
+                    { src: "Любой6.PNG", caption: "Справка гинеколог смотровой кабинет" },
+                    { src: "Любой7.PNG", caption: "Справка стоматолог" },
+                    { src: "Любой8.PNG", caption: "Справка от врача любой специализации " },
+                    { src: "Любой9.PNG", caption: "Справка отсутствие по болезни (Врач, диагноз любой)" },
+                    { src: "Любой10.PNG", caption: "Справка о противопоказаниях для авиаперелётов" },
+                    { src: "Любой11.PNG", caption: "Свидетельство о состоянии здоровья" },
+                    { src: "Любой12.PNG", caption: "Выписка амбулаторного/стационарного больного 027у" },
+                ],
+                prices: [
+                    { name: "Справка от педиатра ", price: "800 руб.",description: "" },
+                    { name: "Справка от врача в свободной форме ", price: "800 руб.", description: "" },
+                    { name: "Флюорография ", price: "800 руб.", description: "" },
+                    { name: "Справка психоневрологический диспансер", price: "800 руб.", description: "" },
+                    { name: "Справка фтизиатр (манту/диаскинтест)", price: "800 руб.", description: "" },
+                    { name: "Справка гинеколог смотровой кабинет ", price: "800 руб.", description: "" },
+                    { name: "Справка стоматолог", price: "800 руб.", description: "" },
+                    { name: "Справка от врача любой специализации   ", price: "800 руб.", description: "" },
+                    { name: "Справка отсутствие по болезни (Врач, диагноз любой)", price: "800 руб.", description: "" },
+                    { name: "Справка о противопоказаниях для авиаперелётов", price: "1000 руб.", description: "" },
+                    { name: "Свидетельство о состоянии здоровья ", price: "1000 руб.", description: "" },
+                    { name: "Выписка амбулаторного/стационарного больного 027у", price: "1500 руб.", description: "" },
+                ],
+                features: ["Официальный документ", "Осмотр. Направления. Анализы.", "Бесплатная доставка до метро", "Оформление за 1 день"]
+            },
+            sport: {
+                title: "Справка для занятий спортом",
+                description: "Медицинские справки для занятий спортом.Справки для участия в соревнованиях.Медицинские заключения о группе здоровья.Справки для сдачи ГТО.",
+                images: [
+                    { src: "Спорт4.PNG", caption: "Медицинское заключение для несовершеннолетних (группа здоровья)" },
+                    { src: "Спорт2.PNG", caption: "Справка 073у для марафона и участия в соревнованиях" },
+                    { src: "Спорт3.PNG", caption: "Справка 073у для занятий спортом/фитнес " },
+                    { src: "Спорт5.PNG", caption: "Справка для сдачи ГТО детская " },
+                    { src: "Спорт.PNG", caption: "Справка по форме 1144(ГТО)" },
+                    { src: "Спорт1.PNG", caption: "Медицинское заключение (группа здоровья)для занятий спортом " },
+                ],
+                prices: [
+                    { name: "Справка по форме 1144(ГТО)", price: "1000 руб.", description: "" },
+                    { name: "Медицинское заключение (группа здоровья)для занятий спортом ", price: "1000 руб.", description: "" },
+                    { name: "Справка 073у для марафона и участия в соревнованиях ", price: "800 руб.", description: "" },
+                    { name: "Справка 073у для занятий спортом/фитнес  ", price: "800 руб.", description: "" },
+                    { name: "Медицинское заключение для несовершеннолетних (группа здоровья) ", price: "800 руб.", description: "" },
+                    { name: "Справка для сдачи ГТО детская  ", price: "600 руб.", description: "" },
+                ],
+                features: ["Официальный документ", "Для любых видов спорта", "Бесплатная доставка до метро", "Оформление за 1 день"]
+            },
+            weapon: {
+                title: "Справка для отдыхв",
+                description: "Справки для санаторно-курортного отдыха.Медицинские справки для  детского  лагеря.Справки об отсутствии контактов/эпидокружении.",
+                images: [
+                    { src: "Санат1.PNG", caption: "Санаторно курортная карта 072у " },
+                    { src: "Санат2.PNG", caption: "Санаторно курортная карта детская 076у" },
+                    { src: "Санат3.PNG", caption: "Справка для получения путевки 070у" },
+                    { src: "Санат4.PNG", caption: "Справка для детского лагеря 079у" },
+                    { src: "Санат5.PNG", caption: "Справка детская об отсутствии контактов/эпидокружение" },
+                    { src: "Санат6.PNG", caption: "Справка взрослая об отсутствии контактов " },
+                ],
+                prices: [
+                    { name: "Санаторно курортная карта 072у ", price: "1200 руб.", description: "" },
+                    { name: "Санаторно курортная карта детская 076у", price: "1200 руб.", description: "" },
+                    { name: "Справка для получения путевки 070у", price: "1100 руб.", description: "" },
+                    { name: "Справка для детского лагеря 079у ", price: "1100 руб.", description: "" },
+                    { name: "Справка детская об отсутствии контактов/эпидокружение ", price: "800 руб.", description: "" },
+                    { name: "Справка взрослая об отсутствии контактов  ", price: "800 руб.", description: "" },
+                ],
+                features: ["Официальный документ", "Соответствует требованиям ", "Бесплатная доставка до метро", "Оформление за 1 день"]
+            },
+            vaccine: {
+                title: "Справка о прививках",
+                description: "Медицинская справка о проведенной профилактической прививке в рамках национального календаря. Туберкулёз; гепатит В,А,С;корь, дифтерия, столбняк, краснуха, полиомиелит,грипп и тд.",
+                images: [
+                    { src: "вакц1.PNG", caption: "Образец справки №1" },
+                    { src: "Снимок.PNG", caption: "Образец справки №2" },
+                    { src: "вакц2.PNG", caption: "Образец справки №3" },
+                    { src: "вакц3.PNG", caption: "Образец справки №4" },
+                    { src: "вакц4.PNG", caption: "Образец справки №5" }
+                ],
+                prices: [
+                    { name: "Справка о прививках", price: "800 руб.", description: " за  одну справку" },
+                ], 
+                features: ["Официальный документ", "Подробная информация о прививках", "Бесплатная доставка до метро", "Оформление за 1 день"]
+            },
+            drugoe: {
+                title: "Если вы затрудняетесь в выборе нужного бланка-просто проконсультируйтесь с нашим специалистом,мы вам обязательно поможем решить проблему.",
+                description: "Разное",
+                images: [
+                    { src: "другое.PNG"  , caption: "Рецепт" },
+                    { src: "другое5.PNG", caption: " Авиаперелёты" },
+                    { src: "другое2.PNG", caption: "Выписка" },
+                    { src: "другое3.PNG", caption: "027" },
+                    { src: "другое7.PNG", caption: "анализ ВИЧ" },  
+                    { src: "другое6.PNG", caption: "анализ ВИЧ" },
+                    { src: "другое4.PNG", caption: "флюорография " },
+                    { src: "другое1.PNG", caption: "Анализ на я/г" },
+                ],      
+                prices: [
+                    { name: "Анализ ВИЧ сифилис гепатиты", price: " 1200руб",description: " за  одну справку"} , 
+                    { name: "Рецепты 5шт(заполняются самостоятельно)",price: "1000р",description: " за  5 справок"} ,
+                    {  name: "Флюорография",price: " 800руб",description: " за  одну справку"},
+                    {  name: "Справка анализ на гельминтов/энтеробиоз",price: " 800руб",description: " за  одну справку" },
+                    { name: "Выписка 027у",price: " 1500 руб",description: " за  одну справку" },
+                    { name: "Справка о противопоказании для авиаперелётов",price: " 1000р",description: " за  одну справку" },
+                ], 
+                features: ["Официальный документ", "Бланки по индивидуальным заказам", "Бесплатная доставка до метро", "Оформление за 1 день"]
+            }
+        };
+
+        // Переменные для управления модальным окном
+        let currentImages = [];
+        let currentImageIndex = 0;
+
+        // Функция для открытия модального окна с изображением
+        function openModal(imageArray, index) {
+            currentImages = imageArray;
+            currentImageIndex = index;
+            
+            const modal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImage');
+            const captionText = document.getElementById('modalCaption');
+            
+            modal.style.display = "block";
+            modalImg.src = currentImages[currentImageIndex].src;
+            captionText.innerHTML = currentImages[currentImageIndex].caption;
+            
+            // Блокируем прокрутку страницы
+            document.body.style.overflow = "hidden";
+        }
+
+        // Функция для закрытия модального окна
+        function closeModal() {
+            const modal = document.getElementById('imageModal');
+            modal.style.display = "none";
+            
+            // Восстанавливаем прокрутку страницы
+            document.body.style.overflow = "auto";
+        }
+
+        // Функция для переключения на следующее изображение
+        function nextImage() {
+            currentImageIndex = (currentImageIndex + 1) % currentImages.length;
+            const modalImg = document.getElementById('modalImage');
+            const captionText = document.getElementById('modalCaption');
+            
+            modalImg.src = currentImages[currentImageIndex].src;
+            captionText.innerHTML = currentImages[currentImageIndex].caption;
+        }
+
+        // Функция для переключения на предыдущее изображение
+        function prevImage() {
+            currentImageIndex = (currentImageIndex - 1 + currentImages.length) % currentImages.length;
+            const modalImg = document.getElementById('modalImage');
+            const captionText = document.getElementById('modalCaption');
+            
+            modalImg.src = currentImages[currentImageIndex].src;
+            captionText.innerHTML = currentImages[currentImageIndex].caption;
+        }
+
+        // Обновляем функцию обновления отображаемой справки
+        function updateCertificateDisplay(certType) {
+            const cert = certificates[certType];
+            const display = document.querySelector('.cert-display');
+
+            // Обновляем заголовок
+            document.getElementById('cert-title').textContent = cert.title;
+
+            // Обновляем описание
+            document.getElementById('cert-description').textContent = cert.description;
+
+            // Обновляем изображения
+            const imagesContainer = document.getElementById('cert-images');
+            imagesContainer.innerHTML = '';
+
+            if (cert.images) {
+                cert.images.forEach((image, index) => {
+                    const imageElement = document.createElement('div');
+                    imageElement.className = 'cert-image';
+                    imageElement.innerHTML = `
+                        <img src="${image.src}" alt="${cert.title}">
+                        <div class="cert-image-caption">${image.caption}</div>
+                    `;
+                    
+                    // Добавляем обработчик клика для открытия модального окна
+                    imageElement.addEventListener('click', () => {
+                        openModal(cert.images, index);
+                    });
+                    
+                    imagesContainer.appendChild(imageElement);
+                });
+            }
+
+            // Обновляем цены
+            const pricesContainer = document.querySelector('.cert-prices');
+            pricesContainer.innerHTML = '';
+
+            if (cert.prices) {
+                cert.prices.forEach(priceOption => {
+                    const priceElement = document.createElement('div');
+                    priceElement.className = 'price-option';
+                    priceElement.innerHTML = `
+                        <h4>${priceOption.name}</h4>
+                        <div class="price">${priceOption.price}</div>
+                        <p>${priceOption.description}</p>
+                    `;
+                    pricesContainer.appendChild(priceElement);
+                });
+            }
+
+            // Обновляем особенности
+            const featuresContainer = document.querySelector('.cert-features');
+            featuresContainer.innerHTML = '';
+
+            if (cert.features) {
+                cert.features.forEach(feature => {
+                    const featureElement = document.createElement('div');
+                    featureElement.className = 'cert-feature';
+                    featureElement.innerHTML = `<i>✅</i> ${feature}`;
+                    featuresContainer.appendChild(featureElement);
+                });
+            }
+
+            // Показываем блок с анимацией
+            display.classList.remove('show');
+            void display.offsetWidth; // перезапуск рендеринга
+            display.classList.add('show');
+
+            // Прокручиваем к блоку
+            display.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        // Обработка кнопок
+        document.querySelectorAll('.cert-button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Удаляем класс active у всех
+                document.querySelectorAll('.cert-button').forEach(b => b.classList.remove('active'));
+                // Добавляем активную кликнутой
+                btn.classList.add('active');
+
+                const certType = btn.getAttribute('data-cert');
+                updateCertificateDisplay(certType);
+            });
+        });
+
+        // Инициализация по умолчанию при загрузке страницы
+window.addEventListener('DOMContentLoaded', () => {
+    const certDisplay = document.querySelector('.cert-display');
+
+    // Убираем скрытие по умолчанию
+    // certDisplay.classList.add('hidden');
+
+    let hasBeenShown = false;
+
+    window.addEventListener('scroll', () => {
+        if (hasBeenShown) return;
+        const rect = certDisplay.getBoundingClientRect();
+        if (rect.top <= window.innerHeight && rect.bottom >= 0) {
+            // раздел уже виден или почти виден
+            updateCertificateDisplay('pool');
+            // Не скрываем
+            // certDisplay.classList.remove('hidden');
+            hasBeenShown = true;
+        }
+    });
+
+    // Остальной код — обработчики модальной и гамбургера
+    document.querySelector('.close').addEventListener('click', closeModal);
+    document.querySelector('.next-btn').addEventListener('click', nextImage);
+    document.querySelector('.prev-btn').addEventListener('click', prevImage);
+
+    document.getElementById('imageModal').addEventListener('click', function(event) {
+        if (event.target === this) {
+            closeModal();
+        }
+    });
+
+    document.addEventListener('keydown', function(event) {
+        if (event.key === 'Escape') {
+            closeModal();
+        }
+        if (event.key === 'ArrowRight') {
+            nextImage();
+        }
+        if (event.key === 'ArrowLeft') {
+            prevImage();
+        }
+    });
+});
+
+        // Обработчик для гамбургер-меню
+        document.querySelector('.hamburger').addEventListener('click', function() {
+            this.classList.toggle('active');
+            document.querySelector('nav ul').classList.toggle('active');
+        });
+
+
+
+   // Удаляем элемент после завершения анимации
+        document.addEventListener('DOMContentLoaded', function() {
+            const logo = document.querySelector('.logo-animation');
+            setTimeout(() => {
+                if (logo && logo.parentNode) {
+                    logo.parentNode.removeChild(logo);
+                }
+            }, 3000);
+        });
+        
+    </script>
+
+
+</body>
+</html>
